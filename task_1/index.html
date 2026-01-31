@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+    />
+  </head>
+  <body>
+    <div class="theme-customizer">
+      <input type="color" id="theme-color-picker" />
+    </div>
+    <button id="print-button">Print</button>
+    <header>
+      <nav>
+        <a href="#" class="logo">MyWebsite</a>
+        <div class="menu-icon">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="dark-mode-toggle">
+          <input type="checkbox" id="dark-mode-checkbox" />
+          <label for="dark-mode-checkbox"></label>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <div class="content">
+          <h1>Welcome to our Website</h1>
+          <p>
+            This is a responsive landing page created using HTML, CSS, and
+            JavaScript.
+          </p>
+        </div>
+        <div class="hero-animation" aria-hidden="true">
+          <svg class="hero-blob" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(300,300)">
+              <path d="M120,-158C156,-118,178,-78,187,-33C196,12,193,61,170,101C148,141,106,171,61,188C16,204,-31,207,-74,194C-118,181,-156,152,-174,110C-193,68,-192,14,-183,-36C-174,-85,-156,-131,-120,-171C-84,-210,-42,-243,1,-244C44,-246,88,-217,120,-158" fill="var(--primary-color)" opacity="0.18"/>
+            </g>
+          </svg>
+        </div>
+        <div class="animated-pictures" aria-hidden="true">
+          <div class="emoji-card">
+            <div class="emoji-icon">💡</div>
+          </div>
+          <div class="emoji-card">
+            <div class="emoji-icon">🚀</div>
+          </div>
+          <div class="emoji-card">
+            <div class="emoji-icon">🎯</div>
+          </div>
+        </div>
+      </section>
+      <section id="about">
+        <div class="content">
+          <h1>About Us</h1>
+          <p>
+            We are a team of passionate developers dedicated to creating
+            beautiful and functional websites.
+          </p>
+        </div>
+      </section>
+      <section id="services">
+        <div class="content">
+          <h1>Our Services</h1>
+          <p>
+            We offer a wide range of services, including web design, web
+            development, and mobile app development.
+          </p>
+        </div>
+      </section>
+      <div class="extended-gallery" aria-hidden="true">
+          <div class="gallery-card">
+            <svg viewBox="0 0 64 64" class="gallery-svg" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="14" width="52" height="34" rx="4" fill="var(--primary-color)" opacity="0.12"/>
+              <path d="M16 26h32M16 34h20" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <div class="gallery-caption">Dashboard</div>
+          </div>
+          <div class="gallery-card">
+            <svg viewBox="0 0 64 64" class="gallery-svg" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="24" r="12" fill="var(--primary-color)" opacity="0.12"/>
+              <rect x="12" y="40" width="40" height="12" rx="3" fill="var(--primary-color)" opacity="0.08"/>
+            </svg>
+            <div class="gallery-caption">Team</div>
+          </div>
+          <div class="gallery-card">
+            <svg viewBox="0 0 64 64" class="gallery-svg" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 44c6-10 20-10 32 0" fill="none" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="20" cy="28" r="4" fill="var(--primary-color)"/>
+              <circle cx="36" cy="22" r="3" fill="var(--primary-color)"/>
+            </svg>
+            <div class="gallery-caption">Analytics</div>
+          </div>
+          <div class="gallery-card">
+            <svg viewBox="0 0 64 64" class="gallery-svg" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="12" width="44" height="36" rx="6" fill="var(--primary-color)" opacity="0.10"/>
+              <path d="M18 22h28M18 30h20M18 38h12" stroke="var(--primary-color)" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <div class="gallery-caption">Documentation</div>
+          </div>
+          <div class="gallery-card">
+            <svg viewBox="0 0 64 64" class="gallery-svg" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 8l10 20-10 28-10-28z" fill="var(--primary-color)" opacity="0.12"/>
+              <circle cx="32" cy="44" r="4" fill="var(--primary-color)"/>
+            </svg>
+            <div class="gallery-caption">Mobile</div>
+          </div>
+          <div class="gallery-card">
+            <svg viewBox="0 0 64 64" class="gallery-svg" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 34c8-12 32-12 40 0" stroke="var(--primary-color)" stroke-width="2" fill="none"/>
+              <circle cx="24" cy="22" r="5" fill="var(--primary-color)"/>
+            </svg>
+            <div class="gallery-caption">Cloud</div>
+          </div>
+        </div>
+
+        <section id="contact">
+        <div class="content">
+          <h1>Contact Us</h1>
+          <p>
+              You can contact us by email at
+              <a href="mailto:contact@mywebsite.com">contact@mywebsite.com</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+    <button id="back-to-top">Top</button>
+    <script src="script.js"></script>
+    <footer>
+      <p>&copy; 2025 Responsive Landing Page. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
